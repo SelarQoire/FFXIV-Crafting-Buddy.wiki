@@ -2,7 +2,7 @@ Welcome to the FFXIV-Crafting-Buddy wiki!  Thanks for coming to visit this page.
 
 This project solves the problem of crafting in Final Fantasy XIV.  Given a set of crafter characteristics, a recipe, other miscellaneous values, and the state of the craft, it calculates the optimal action to take.  It is sensitive to whether previous actions have succeeded or failed and to the current condition of the craft.  It also takes into account the relative values of HQ and NQ outputs and materials.  It is NOT just a macro generator - it is a real time crafting optimizer.  If you are looking for a macro generator, I highly recommend using the [FFXIV Crafting Optimizer](http://ffxiv-beta.lokyst.net/#/simulator) developed by [doxxx](https://github.com/doxxx).  
 
-This project is written in Java and has a simplistic UI.  I may improve it in the future, port it to a website, or make a mobile app.  I'm also very happy to give control over such a project to another person.  
+This project is written in Java and has a simplistic UI.  [You'll need to have java installed to run it.](https://www.java.com/en/download/help/download_options.xml)  I may improve it in the future, port it to a website, or make a mobile app.  I'm also very happy to give control over such a project to another person.  
 
 I used the crafting simulator developed by doxxx to train this solution.  His solution is written in JavaScript, which I ported to Java.  I also use the recipe lists he supplies on his site.  I am very grateful to him for [making his code public](https://github.com/doxxx/ffxiv-craft-opt-web) and saving me a ton of work. 
 

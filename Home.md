@@ -6,7 +6,7 @@ This project solves the problem of crafting in Final Fantasy XIV.  Given a set o
 
 This project is written in Java and has a simplistic UI.  I may improve it in the future, port it to a website, or make a mobile app.  I'm also very happy to give control over such a project to another person.  
 
-I used the crafting simulator developed by [doxxx](https://github.com/doxxx/ffxiv-craft-opt-web) and ported it to Java in order to train this solution.   I also used the recipe lists he supplied on his site.  I am very grateful to him for making his code public and saving me a ton of work. 
+I used the crafting simulator developed by [doxxx](https://github.com/doxxx/ffxiv-craft-opt-web) to train this solution.  His solution is written in JavaScript, which I ported to Java.  I also use the recipe lists he supplies on his site.  I am very grateful to him for making his code public and saving me a ton of work. 
 
 The FFXIV Crafting Buddy uses the Double DQN approach developed by Van Hasselt, Guez & Silver (2016).  This method is an improvement on the Deep Q-learning approach in Mnih et al (2015), which was famously used by Google DeepMind to beat Atari games based only on pixel input:
 

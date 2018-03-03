@@ -12,6 +12,8 @@ https://www.youtube.com/watch?v=V1eYniJ0Rnk
 
 The Wikipedia page for this method is a bit sparse: https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning.  If you are interested in the method, I suggest starting with the DeepMind paper on which it is based.  These papers also assume that the reader is familiar with the basics of Q-Learning; if you are interested in learning about that, the Wikipedia page is a good place to start.  
 
+If you play FFXIV and are on the Famfrit server, come say hi to me.  I am Selar Q'oire.  If you find bugs or have feature requests, send me a message here, in game, or on [Reddit](https://www.reddit.com/user/SelarQoire/).  
+
 References
 
 Mnih, V., Kavukcuoglu, K., Silver, D., Rusu, A. A., Veness, J., Bellemare, M. G., ... & Petersen, S. (2015). Human-level control through deep reinforcement learning. _Nature, 518_(7540), 529.

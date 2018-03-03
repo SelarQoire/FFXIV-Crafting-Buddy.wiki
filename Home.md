@@ -12,6 +12,6 @@ The Wikipedia page for this method is a bit sparse: https://en.wikipedia.org/wik
 
 References
 
-Van Hasselt, H., Guez, A., & Silver, D. (2016, February). Deep Reinforcement Learning with Double Q-Learning. In __AAAI __(Vol. 16, pp. 2094-2100).
+Van Hasselt, H., Guez, A., & Silver, D. (2016, February). Deep Reinforcement Learning with Double Q-Learning. In _AAAI_ (Vol. 16, pp. 2094-2100).
 
 Mnih, V., Kavukcuoglu, K., Silver, D., Rusu, A. A., Veness, J., Bellemare, M. G., ... & Petersen, S. (2015). Human-level control through deep reinforcement learning. _Nature, 518_(7540), 529.

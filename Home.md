@@ -2,7 +2,7 @@ Welcome to the FFXIV-Crafting-Buddy wiki!
 
 Thanks for coming to visit this page.  
 
-This project solves the problem of crafting in Final Fantasy XIV.  Given a set of crafter characteristics, a recipe, the state of the craft, it calculates the optimal action to take.  It is sensitive to whether previous actions have succeeded or failed and to the current condition of the craft.  It is also takes into account the relative values of HQ and NQ outputs and materials.  It is NOT just a macro generator - it is a real time crafting optimizer.  
+This project solves the problem of crafting in Final Fantasy XIV.  Given a set of crafter characteristics, a recipe, other miscellaneous values, and the state of the craft, it calculates the optimal action to take.  It is sensitive to whether previous actions have succeeded or failed and to the current condition of the craft.  It also takes into account the relative values of HQ and NQ outputs and materials.  It is NOT just a macro generator - it is a real time crafting optimizer.  
 
 The FFXIV Crafting Buddy uses the Double DQN approach developed by Van Hasselt, Guez & Silver (2016).  This method is an improvement on the Deep Q-learning approach in Mnih et al (2015), which was famously used by Google Deep Mind to beat Atari games based only on pixel input:
 

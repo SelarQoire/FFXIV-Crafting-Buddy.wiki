@@ -8,7 +8,7 @@ Deep Q-Learning approaches use a sampling method to train a neural net that appr
 
 The neural net has 105 inputs.  These are various measures of the state and effects that can be in play, plus one input for whether each action is usable.  It has 100 hidden units and one output unit.  I use a [leaky ReLU](https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Leaky_ReLUs) activation function.  
 
-The [Wikipedia page for this method](https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning) is a bit sparse.  If you are interested in the method, I suggest starting with the [DeepMind paper on which it is based](http://www.nature.com/nature/journal/v518/n7540/pdf/nature14236.pdf).  These papers also assume that the reader is familiar with the basics of [Q-Learning](https://en.wikipedia.org/wiki/Q-learning); if you are interested in learning about that, the Wikipedia page is a good place to start.  
+The [Wikipedia page for the Double DQN method](https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning) is a bit sparse.  If you are interested in the method, I suggest starting with the [DeepMind paper on which it is based](http://www.nature.com/nature/journal/v518/n7540/pdf/nature14236.pdf).  These papers also assume that the reader is familiar with the basics of [Q-Learning](https://en.wikipedia.org/wiki/Q-learning); if you are interested in learning about that, the Wikipedia page is a good place to start.  
 
 References
 

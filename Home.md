@@ -6,7 +6,7 @@ This project solves the problem of crafting in Final Fantasy XIV.  Given a set o
 
 The FFXIV Crafting Buddy uses the Double DQN approach developed by Van Hasselt, Guez & Silver (2016).  This method is an improvement on the Deep Q-learning approach in Mnih et al (2015), which was famously used by Google Deep Mind to beat Atari games based only on pixel input:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/V1eYniJ0Rnk" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+https://www.youtube.com/watch?v=V1eYniJ0Rnk
 
 The Wikipedia page for this method is a bit sparse: https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning.  If you are interested in the method, I suggest starting with the Deep Mind paper on which it is based.  These papers also assume that the reader is familiar with the basics of Q-Learning; if you are interested in learning about that, the wikipedia page is a good place to start.  
 

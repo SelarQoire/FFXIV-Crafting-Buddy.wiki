@@ -10,7 +10,7 @@ The FFXIV Crafting Buddy uses the Double DQN approach developed by Van Hasselt, 
 
 https://www.youtube.com/watch?v=V1eYniJ0Rnk
 
-The Wikipedia page for this method is a bit sparse: https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning.  If you are interested in the method, I suggest starting with the DeepMind paper on which it is based.  These papers also assume that the reader is familiar with the basics of Q-Learning; if you are interested in learning about that, the Wikipedia page is a good place to start.  
+The [Wikipedia page for this method](https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning) is a bit sparse.  If you are interested in the method, I suggest starting with the [DeepMind paper on which it is based](http://www.nature.com/nature/journal/v518/n7540/pdf/nature14236.pdf).  These papers also assume that the reader is familiar with the basics of [Q-Learning](https://en.wikipedia.org/wiki/Q-learning); if you are interested in learning about that, the Wikipedia page is a good place to start.  
 
 If you play FFXIV and are on the Famfrit server, come say hi to me.  I am Selar Q'oire.  If you find bugs or have feature requests, send me a message here, in game, or on [Reddit](https://www.reddit.com/user/SelarQoire/).  
 

@@ -4,6 +4,10 @@ The FFXIV Crafting Buddy uses the Double DQN approach developed by Van Hasselt, 
 
 https://www.youtube.com/watch?v=V1eYniJ0Rnk
 
+Deep Q-Learning approaches use a sampling method to train a neural net that approximates the value of a state or a state/action pair.  Once this net has been trained, the FFXIV Crafting Buddy uses an [expectimax search](https://en.wikipedia.org/wiki/Expectiminimax_tree) to find the best move in a given situation.  
+
+The neural net has 105 inputs.  These are various measures of the state and effects that can be in play, plus one input for whether each action is usable.  It has 100 hidden units and one output unit.  I use a [leaky ReLU](https://en.wikipedia.org/wiki/Rectifier_(neural_networks)#Leaky_ReLUs) activation function.  
+
 The [Wikipedia page for this method](https://en.wikipedia.org/wiki/Q-learning#Double_Q-learning) is a bit sparse.  If you are interested in the method, I suggest starting with the [DeepMind paper on which it is based](http://www.nature.com/nature/journal/v518/n7540/pdf/nature14236.pdf).  These papers also assume that the reader is familiar with the basics of [Q-Learning](https://en.wikipedia.org/wiki/Q-learning); if you are interested in learning about that, the Wikipedia page is a good place to start.  
 
 References

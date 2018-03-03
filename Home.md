@@ -6,5 +6,7 @@ This project is written in Java and has a simplistic UI.  [You'll need to have j
 
 If you play FFXIV and are on the Famfrit server, come say hi to me.  I am Selar Q'oire.  If you find bugs or have feature requests, send me a message here, in game, or on [Reddit](https://www.reddit.com/user/SelarQoire/).  
 
+If you're interested in technical details of the project, you can read about them [here](https://github.com/SelarQoire/FFXIV-Crafting-Buddy/wiki/Technical-Details).
+
 
 
